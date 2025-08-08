@@ -20,7 +20,7 @@ app.post('/uri', async (req, res) => {
 
     try {
 
-        const result = await pinata.pinJSONToIPFS(metadata, {pinataMetadata: {name: `${metadata.mint}_metadata`}})
+        const result = await pinata.pinJSONToIPFS(metadata, {pinataMetadata: {name: `${metadata.name}_metadata`}})
 
         res.json({uri: `https://gateway.pinata.cloud/ipfs/${result.IpfsHash}`})
 
